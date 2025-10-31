@@ -12,7 +12,7 @@ const fetchProductsTitle = createAsyncThunk(
   "product/fetch_productTitle",
   () => {
     return axios
-      .get("https://fakestoeapi.com/products")
+      .get("https://fakestoreapi.com/products")
       .then((response) => response.data.map((product) => product.title));
   }
 );
